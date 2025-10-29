@@ -29,7 +29,7 @@ lerna-debug.log*
 pnpm-debug.log*
 
 # Package manager lock files
-package-lock.json
+!package-lock.json
 yarn.lock
 pnpm-lock.yaml
 .pnpm-store/
@@ -881,6 +881,9 @@ venv.bak/
 # Data files
 *.csv
 *.json
+!package.json
+!package-lock.json
+!tsconfig.json
 *.xml
 *.parquet
 data/
